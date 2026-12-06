@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.1",
+  "channel": "stable",
+  "minShellVersion": "1.0.0",
+  "mandatory": false,
+  "publishedAt": "2026-12-06T23:47:21.088Z",
+  "releaseNotes": [
+    "新增 Ed25519 双轨签名热更新与异常自动回滚体系",
+    "全栈体积瘦身与 0.0% 空载 CPU / 极速冷启动优化",
+    "玄漆金声与越前和纸双主题全页面深漆视觉打磨",
+    "FastAPI 后端 SQLite WAL 并发与算力/卡密原子防双花加固",
+    "全量 BLA v3.8.0 抗逆向安全加固"
+  ],
+  "releaseUrl": "https://github.com/macphuongchi851-debug/huixiang-releases/releases",
+  "hot": {
+    "filename": "huixiang-1.0.1.hxhot",
+    "url": "artifacts/huixiang-1.0.1.hxhot",
+    "sigUrl": "artifacts/huixiang-1.0.1.hxhot.sig",
+    "signature": "Lr2mhs8RGIam22dsLxOPpe+4MaO8zUztGFkBbCAF5YQbExf/OhnxMRcxdNBr5KmSOgvL2Of1uki2NJ+91P/hDQ==",
+    "sha256": "afba096e2419760ef5c2717e231c6ddfa83270efc7a3b7d09c111853474c0a17",
+    "size": 5601393,
+    "fileCount": 114
+  },
+  "shells": {
+    "darwin-arm64": {
+      "filename": "HuiXiang-1.0.1-mac-arm64.zip",
+      "url": "https://github.com/macphuongchi851-debug/huixiang-releases/releases/download/v1.0.1/HuiXiang-1.0.1-mac-arm64.zip",
+      "sha256": "6fce2f52a338e625cc114e4cf718c1d78a1c544e37be89080a1b7de3f650097e",
+      "size": 135905117,
+      "sha256Signature": "vHCOGs0z7vcKAmlA58InDACtKXVzN5+D+QZKx+9wqfGPtd8Kht+DUGLkkw5ihCCsMtz8wjIBmI0JVLQLM6AfBQ=="
+    },
+    "darwin-x64": {
+      "filename": "HuiXiang-1.0.1-mac-x64.zip",
+      "url": "https://github.com/macphuongchi851-debug/huixiang-releases/releases/download/v1.0.1/HuiXiang-1.0.1-mac-x64.zip",
+      "sha256": "359610050376e1555759e516284c2550576b14941b6fa91debfccd678981b69c",
+      "size": 142997632,
+      "sha256Signature": "wj/QoiNOqneUtofBP3XAfDxxtRcCLDbqrc672QpzZewKlSneKlNF1LJ1eeYCkfyKWrR0TFv9VO6wa5Mtr27QDw=="
+    },
+    "win32-x64": {
+      "filename": "HuiXiang-Setup-1.0.1-win-x64.exe",
+      "url": "https://github.com/macphuongchi851-debug/huixiang-releases/releases/download/v1.0.1/HuiXiang-Setup-1.0.1-win-x64.exe",
+      "sha256": "b2d6b1f9c0b812788c53062ab7814d8d9ec0cd8f1ca87caf76e96644cc7d09ba",
+      "size": 121938963,
+      "sha256Signature": "ITyxw3ysuz+TSdSsp6f8eqGIndjX8g0fPi+W0wxnml8c31wq71QiTPgjiOChuGIN7UDjcrcgl08fpFoGqG1WAw=="
+    }
+  },
+  "signatureKeyId": "huixiang-release-2026",
+  "signature": "8jM9kb9BB2C3j/5PA/ZoXw9HQYMoCtq9hwt8RG6ylkH9phi4Y9UD2/ZB2He5IGa12VyLZzdX3aFKBA4HMZa2Bg=="
+}
