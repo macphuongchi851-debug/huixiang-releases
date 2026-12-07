@@ -1,50 +1,27 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "channel": "stable",
   "minShellVersion": "1.0.0",
   "mandatory": false,
-  "publishedAt": "2026-12-07T11:29:27.675Z",
+  "publishedAt": "2026-12-07T15:14:39.396Z",
   "releaseNotes": [
-    "云端会员直连与国内免翻墙双链路全面升级，弱网自动自愈且不中断 AI 接待",
-    "补齐云端提交回执、含斜杠模型路由、限流无损重试与 7×24 防重防泄漏加固",
-    "AI 辅助中心加宽适配、深色模式全套色阶修复与多窗口 SLA 提示去重",
-    "macOS 双架构（arm64/x64）深度重签、Windows x64 安装包与热更包再瘦身 22.6%",
-    "全量 BLA v3.8.0 Counter-REA 抗逆向分级加固与热更新安全自检"
+    "抖店网页版升级为内嵌飞鸽客服工作台，支持窗口内直接登录、自动识别店名与 AI 接待桥接",
+    "拼多多店铺身份核验高韧性升级，弱网/限流自动单飞重试与风控验证精准提示，降低采集误中断",
+    "补齐京东、小红书千帆、得物、快手、微信小店五平台真实登录探测、店名提取与手动接待清晰状态",
+    "闲鱼登录/登出时序与多店铺 AI 恢复链路加固，消除假在线与后台无意义轮询写盘",
+    "暗色模式深度补全与模型发布面板稳定性优化，全量 BLA v3.8.0 分级加固"
   ],
   "releaseUrl": "https://github.com/macphuongchi851-debug/huixiang-releases/releases",
   "hot": {
-    "filename": "huixiang-1.0.3.hxhot",
-    "url": "artifacts/huixiang-1.0.3.hxhot",
-    "sigUrl": "artifacts/huixiang-1.0.3.hxhot.sig",
-    "signature": "615OSdRAYaM3yoXESKVYCTL/fCx4x/12mtVmtkYFnWfdyNWlR09D25h3GFi8QUEMGLEsL6ie6Ke2iddm+CisBQ==",
-    "sha256": "d2b9db5031438f5013d6d239098b682a262fdca694063b7ba45c08dc8c95bcd9",
-    "size": 4893093,
+    "filename": "huixiang-1.0.4.hxhot",
+    "url": "artifacts/huixiang-1.0.4.hxhot",
+    "sigUrl": "artifacts/huixiang-1.0.4.hxhot.sig",
+    "signature": "lGP6VIks3Sp5vAiz+h6GZkL2+ZMRhKg8zq+KfLjCsJ/UlKLGz4maQk5jWpyOps8rwWScoL2Qs2XhEPdb8ChVAg==",
+    "sha256": "5c94f6f3d9a978ad402385442f5e94e0193fe643525630f4ca070d7aac6f0cf4",
+    "size": 4943757,
     "fileCount": 143
   },
-  "shells": {
-    "darwin-arm64": {
-      "filename": "HuiXiang-1.0.3-mac-arm64.zip",
-      "url": "https://github.com/macphuongchi851-debug/huixiang-releases/releases/download/v1.0.3/HuiXiang-1.0.3-mac-arm64.zip",
-      "sha256": "d824a72e2d800e542ea699a8d4d400ffe954235622219627cb82182df5a4b680",
-      "size": 130218383,
-      "sha256Signature": "gVWSZQ7O5WSFOnFfjXPHVbzpa1bf9xQv7l6XuwihuolEyeE0dDbEamwpuRHMnsVlpQhKe6BTp70+ziJTvg8ABw=="
-    },
-    "darwin-x64": {
-      "filename": "HuiXiang-1.0.3-mac-x64.zip",
-      "url": "https://github.com/macphuongchi851-debug/huixiang-releases/releases/download/v1.0.3/HuiXiang-1.0.3-mac-x64.zip",
-      "sha256": "6637779e269c48673f5a9d495296804a69e4a294b1448e7244a180b479686830",
-      "size": 137058727,
-      "sha256Signature": "5RwJc1Dj6tNe/E6/+yfEN6oEsqvY5BuIPP9ghAaklu5/XG3RYVllbUF4XClyCKANEaHMqgqFr8pqKKdDZijTCQ=="
-    },
-    "win32-x64": {
-      "filename": "HuiXiang-Setup-1.0.3-win-x64.exe",
-      "url": "https://github.com/macphuongchi851-debug/huixiang-releases/releases/download/v1.0.3/HuiXiang-Setup-1.0.3-win-x64.exe",
-      "sha256": "a44640e0fb6ec090dc14663ffe61891f9a167f35c37d4554389ef170512b83b1",
-      "size": 120788550,
-      "sha256Signature": "t+xAH+4O1IxJyIYhF4nkMGL6LZrpwupqSwmjPGQcdu4OgEviSAH/mNLDD5hlwxFF4457dT9TxiRKjmAiTcI9Bw=="
-    }
-  },
   "signatureKeyId": "huixiang-release-2026",
-  "signature": "KCKI0F4ZfgBrvXVTh0YVQ8NNMoUGlwnczwoqbyG6q1vOtrl9257iyeAR908SbOAbHqEccOeu6CFHBOQl93hGAA=="
+  "signature": "Ur+uQCcL8kxfeTdbE0K9YoIIQ1lcotLIthNBM4hSwZPeiVMWrZRIIMUuWaufI2pX1BekE9wRPRAGS2c+YM06Bw=="
 }
