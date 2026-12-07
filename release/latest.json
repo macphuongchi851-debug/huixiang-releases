@@ -4,24 +4,24 @@
   "channel": "stable",
   "minShellVersion": "1.0.0",
   "mandatory": false,
-  "publishedAt": "2026-12-07T18:32:59.292Z",
+  "publishedAt": "2026-12-07T22:41:03.168Z",
   "releaseNotes": [
-    "全平台本机 OCR 深度加固与跨图合批提速，精简版/英文版 Windows 自动启用云端视觉兜底识字并本地缓存",
-    "彻底修复关闭软件时抛出 Object has been destroyed 弹窗异常，补全全主进程关窗销毁防护",
-    "抖店与全平台店名抓取升级、保护自定义店名、自动自愈历史「账号管理」与闲鱼残留 cookie 隔离",
+    "优化全平台本机图片识字稳定性与批量识字速度，精简版/英文版 Windows 自动启用云端视觉兜底并本地缓存",
+    "修复关闭软件时偶发报错弹窗问题，完善退出与关窗清理流程",
+    "优化抖店及多平台店铺名称自动识别，保留手动修改的自定义店名，修复历史异常店名与闲鱼退出登录状态残留",
     "新手引导支持一键跳过及先跳过商品导入直接保存接待规则，且跨窗口实时同步",
-    "全局统一美元余额展示算力（去除冗余次数）、修复模型名与暗黑模式弹窗补齐，全量 BLA v3.8.0 加固"
+    "统一顶部与各页面余额展示方式，优化模型显示名称并补齐暗黑模式弹窗样式"
   ],
   "releaseUrl": "https://github.com/macphuongchi851-debug/huixiang-releases/releases",
   "hot": {
     "filename": "huixiang-1.0.5.hxhot",
     "url": "artifacts/huixiang-1.0.5.hxhot",
     "sigUrl": "artifacts/huixiang-1.0.5.hxhot.sig",
-    "signature": "Ll79GfjrMbqtcgeyVHIlXWciJsK60zosIjcJj+PQU9rLALOPtn3d54Vv7Ea9t5j/7d2wS5ECsg64kNkb0ABqDw==",
-    "sha256": "f3502482cc40294611fe1bbba74b306896331686ac7909d05b02ecc1fc9d7a2b",
-    "size": 4973152,
+    "signature": "uwYkvCQEGSCGYowqnhm8sFHcboiqZU/CMp7IYrArSU2YXqM01jII5bw+6x94TjAiy+8RwrcnPV8lGAa7cY01BQ==",
+    "sha256": "f20868956e5459de6b6d2838faa84d4107ddd39f5b2ace0bcfdf570c1c19f297",
+    "size": 4973115,
     "fileCount": 143
   },
   "signatureKeyId": "huixiang-release-2026",
-  "signature": "E9aRm6jxXQDvhivq4UTWQVstXI7dL4BBhwzla3HcXeEMDg2wph38ghztDu9GYnClXw8JgqZHbfOPIQZGO2q3DQ=="
+  "signature": "m4ATtOOd29ynGVvtUm0gp4g4tV1Da8XxyZ64VlFaDUvyYS0gR5xhMXOJxTm53K7kzryw/hlsyda8TocYZoBtCQ=="
 }
