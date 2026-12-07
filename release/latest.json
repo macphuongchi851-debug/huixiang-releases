@@ -1,27 +1,24 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "channel": "stable",
   "minShellVersion": "1.0.0",
   "mandatory": false,
-  "publishedAt": "2026-12-07T22:41:03.168Z",
+  "publishedAt": "2026-12-07T23:15:26.146Z",
   "releaseNotes": [
-    "优化全平台本机图片识字稳定性与批量识字速度，精简版/英文版 Windows 自动启用云端视觉兜底并本地缓存",
-    "修复关闭软件时偶发报错弹窗问题，完善退出与关窗清理流程",
-    "优化抖店及多平台店铺名称自动识别，保留手动修改的自定义店名，修复历史异常店名与闲鱼退出登录状态残留",
-    "新手引导支持一键跳过及先跳过商品导入直接保存接待规则，且跨窗口实时同步",
-    "统一顶部与各页面余额展示方式，优化模型显示名称并补齐暗黑模式弹窗样式"
+    "优化店铺待配置提醒逻辑：已完成接待配置（含复用其他店铺配置）的店铺自动隐藏并自愈旧提示，不再反复弹出",
+    "修复点开并关闭「基础设置」后误触发「待完成接待配置」提示的问题，未配置店铺继续保留一键续配入口"
   ],
   "releaseUrl": "https://github.com/macphuongchi851-debug/huixiang-releases/releases",
   "hot": {
-    "filename": "huixiang-1.0.5.hxhot",
-    "url": "artifacts/huixiang-1.0.5.hxhot",
-    "sigUrl": "artifacts/huixiang-1.0.5.hxhot.sig",
-    "signature": "uwYkvCQEGSCGYowqnhm8sFHcboiqZU/CMp7IYrArSU2YXqM01jII5bw+6x94TjAiy+8RwrcnPV8lGAa7cY01BQ==",
-    "sha256": "f20868956e5459de6b6d2838faa84d4107ddd39f5b2ace0bcfdf570c1c19f297",
-    "size": 4973115,
+    "filename": "huixiang-1.0.6.hxhot",
+    "url": "artifacts/huixiang-1.0.6.hxhot",
+    "sigUrl": "artifacts/huixiang-1.0.6.hxhot.sig",
+    "signature": "Q1z32bVd+2CgczIweTfSfWeJcML04LeNOPcMklghQDNi6ACyQupkjse+Lc+TrGClCDqOvxDESH4xd8jmLbnoCw==",
+    "sha256": "ecea315cc9031f94f30241757a3dbbf15eba59206a15318d9d9eb7630ddc6438",
+    "size": 4974787,
     "fileCount": 143
   },
   "signatureKeyId": "huixiang-release-2026",
-  "signature": "m4ATtOOd29ynGVvtUm0gp4g4tV1Da8XxyZ64VlFaDUvyYS0gR5xhMXOJxTm53K7kzryw/hlsyda8TocYZoBtCQ=="
+  "signature": "skYk1svgA176Oyd+MbTrzcKeqoeZn7kxZ3ZRPugRP/Fhm0r/JnXEWAW5OLcastMTXFHfcgI9N5xpBNmD4faFAg=="
 }
