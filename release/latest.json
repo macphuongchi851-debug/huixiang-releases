@@ -1,24 +1,28 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.6",
+  "version": "1.0.7",
   "channel": "stable",
   "minShellVersion": "1.0.0",
   "mandatory": false,
-  "publishedAt": "2026-12-07T23:15:26.146Z",
+  "publishedAt": "2026-12-08T00:24:58.390Z",
   "releaseNotes": [
-    "优化店铺待配置提醒逻辑：已完成接待配置（含复用其他店铺配置）的店铺自动隐藏并自愈旧提示，不再反复弹出",
-    "修复点开并关闭「基础设置」后误触发「待完成接待配置」提示的问题，未配置店铺继续保留一键续配入口"
+    "优化侧栏底部与低余额提示：移除「添加客服」按钮，低余额提醒直接引导至兑换充值与购卡入口",
+    "新增官方卡网快捷购卡入口：登录弹窗与算力充值页均支持一键前往购买兑换码并实时兑换到账",
+    "精简管理员模型发布中心：移除「会员与额度」「卡密与台账」页签及对应数字卡片，显著加快加载速度",
+    "优化模型同步筛选体验：「商品与聊天知识学习」支持浏览并一键加入全部可用模型，识图场景自动过滤纯文本模型",
+    "全面优化暗黑模式可读性：修复「转人工关键词库」、质检会话气泡、接待规则、运营配置与启动协议等深色对比度问题",
+    "修复跨窗口同步误清基础设置、未配置引导状态残留等多项稳定性问题"
   ],
   "releaseUrl": "https://github.com/macphuongchi851-debug/huixiang-releases/releases",
   "hot": {
-    "filename": "huixiang-1.0.6.hxhot",
-    "url": "artifacts/huixiang-1.0.6.hxhot",
-    "sigUrl": "artifacts/huixiang-1.0.6.hxhot.sig",
-    "signature": "Q1z32bVd+2CgczIweTfSfWeJcML04LeNOPcMklghQDNi6ACyQupkjse+Lc+TrGClCDqOvxDESH4xd8jmLbnoCw==",
-    "sha256": "ecea315cc9031f94f30241757a3dbbf15eba59206a15318d9d9eb7630ddc6438",
-    "size": 4974787,
-    "fileCount": 143
+    "filename": "huixiang-1.0.7.hxhot",
+    "url": "artifacts/huixiang-1.0.7.hxhot",
+    "sigUrl": "artifacts/huixiang-1.0.7.hxhot.sig",
+    "signature": "IyqWliFEKCfSvqgMBorgNrfJNvow1BsnWBAUHJghScMel6mfVi0RFtPbOX2itIAO4RE31mbiu31EPdvQ8kvsAQ==",
+    "sha256": "19ec997e70ff987d10703899f994c1229377003db043c8888b94cabe469ec6ab",
+    "size": 4963579,
+    "fileCount": 142
   },
   "signatureKeyId": "huixiang-release-2026",
-  "signature": "skYk1svgA176Oyd+MbTrzcKeqoeZn7kxZ3ZRPugRP/Fhm0r/JnXEWAW5OLcastMTXFHfcgI9N5xpBNmD4faFAg=="
+  "signature": "KtcIqt3sRgNk5529QpOXa6Vs2m2c1mp3oV2O8uZYYreF6CguM78KU5+eLZpKfSAbNgP1L9Ki2D7UOSZ/YYqSDg=="
 }
