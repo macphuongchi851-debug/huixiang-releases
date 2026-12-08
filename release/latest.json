@@ -1,27 +1,25 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.8",
+  "version": "1.0.9",
   "channel": "stable",
   "minShellVersion": "1.0.0",
   "mandatory": false,
-  "publishedAt": "2026-12-08T03:12:03.323Z",
+  "publishedAt": "2026-12-08T05:08:57.460Z",
   "releaseNotes": [
-    "开放「买家多模态识图」全部候选模型自由选用：管理员可按需将 DeepSeek 等任意可用模型一键加入识图场景",
-    "扩展会员中心「官方大模型选用」至全四场景：新增「商品与聊天知识学习」「上下文摘要压缩」下拉选项，四类模型均按编号去重并独立生效",
-    "修复会员中心下拉菜单层级与背景刷新覆盖问题，优化小屏弹窗自适应滚动与未保存偏好高亮提示",
-    "修复已下架旧模型偏好阻塞保存、管理员撤销草稿报错及图文商品学习路由与输出上限问题",
-    "优化暗黑模式下拉框聚焦与禁用态样式，修复系统体检多场景模型重复计数并在充值页标亮当前选用模型"
+    "优化多图商品知识学习：拼多多商品详情图自动按最多 2 张合批发送并优化逐图标识提示词，在保持提取准确度的同时约减半调用次数",
+    "提升单商品学习容量与并发速度：单商品学习调用上限放宽至 40 次、并发度提升至 4，彻底解决多图商品触发“超过 12 次上限”报错问题",
+    "优化学习确认弹窗错误提示：超限时展示真实商品名称且不再泄露内部编号，修复长报错条向左裁切出弹窗的问题"
   ],
   "releaseUrl": "https://github.com/macphuongchi851-debug/huixiang-releases/releases",
   "hot": {
-    "filename": "huixiang-1.0.8.hxhot",
-    "url": "artifacts/huixiang-1.0.8.hxhot",
-    "sigUrl": "artifacts/huixiang-1.0.8.hxhot.sig",
-    "signature": "aYKAF4LumJDGVdhgpNY5YbyaLsqnbhN/lfF8lJ+bupa0ltQvaIQRhu6q1OkJvwcqi4elfVQwpHuhzckE3X83BQ==",
-    "sha256": "67ee4af5e591e986773ef9c4d286ab1eff7b6ac0e9ac6c669429fc2c53f7c9d9",
-    "size": 4968512,
+    "filename": "huixiang-1.0.9.hxhot",
+    "url": "artifacts/huixiang-1.0.9.hxhot",
+    "sigUrl": "artifacts/huixiang-1.0.9.hxhot.sig",
+    "signature": "P+h2aJZxGYuRNAgAkFU8K96vsXsQernJ3CoyU+nHZM9s4KnUTN7jscL6O0CKVQupeigEA54RRVWLK3wDLk3kDg==",
+    "sha256": "9fee6850492b03b3373709705d5305fb7ca980131a31a2780858f25ae5f2a561",
+    "size": 4974228,
     "fileCount": 142
   },
   "signatureKeyId": "huixiang-release-2026",
-  "signature": "NWpLP4KwSqp9+Tyd+q9tMGclfnZUrqZ3oioii6eCi8mZcSVJyaVF/YIaUfq4Sw6F5tTajPdC9SBMK5+d/XpxBg=="
+  "signature": "67v3/b7N7O1jHTEpOcO3kRDMqqXj1zddTKlDcu0XnjxWXjwmEED9dli4uJSTIgI1jXpaFHxCQtVJVO872LGXDA=="
 }
