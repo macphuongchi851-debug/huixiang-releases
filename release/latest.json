@@ -1,28 +1,27 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "channel": "stable",
   "minShellVersion": "1.0.0",
   "mandatory": false,
-  "publishedAt": "2026-12-08T00:24:58.390Z",
+  "publishedAt": "2026-12-08T03:12:03.323Z",
   "releaseNotes": [
-    "优化侧栏底部与低余额提示：移除「添加客服」按钮，低余额提醒直接引导至兑换充值与购卡入口",
-    "新增官方卡网快捷购卡入口：登录弹窗与算力充值页均支持一键前往购买兑换码并实时兑换到账",
-    "精简管理员模型发布中心：移除「会员与额度」「卡密与台账」页签及对应数字卡片，显著加快加载速度",
-    "优化模型同步筛选体验：「商品与聊天知识学习」支持浏览并一键加入全部可用模型，识图场景自动过滤纯文本模型",
-    "全面优化暗黑模式可读性：修复「转人工关键词库」、质检会话气泡、接待规则、运营配置与启动协议等深色对比度问题",
-    "修复跨窗口同步误清基础设置、未配置引导状态残留等多项稳定性问题"
+    "开放「买家多模态识图」全部候选模型自由选用：管理员可按需将 DeepSeek 等任意可用模型一键加入识图场景",
+    "扩展会员中心「官方大模型选用」至全四场景：新增「商品与聊天知识学习」「上下文摘要压缩」下拉选项，四类模型均按编号去重并独立生效",
+    "修复会员中心下拉菜单层级与背景刷新覆盖问题，优化小屏弹窗自适应滚动与未保存偏好高亮提示",
+    "修复已下架旧模型偏好阻塞保存、管理员撤销草稿报错及图文商品学习路由与输出上限问题",
+    "优化暗黑模式下拉框聚焦与禁用态样式，修复系统体检多场景模型重复计数并在充值页标亮当前选用模型"
   ],
   "releaseUrl": "https://github.com/macphuongchi851-debug/huixiang-releases/releases",
   "hot": {
-    "filename": "huixiang-1.0.7.hxhot",
-    "url": "artifacts/huixiang-1.0.7.hxhot",
-    "sigUrl": "artifacts/huixiang-1.0.7.hxhot.sig",
-    "signature": "IyqWliFEKCfSvqgMBorgNrfJNvow1BsnWBAUHJghScMel6mfVi0RFtPbOX2itIAO4RE31mbiu31EPdvQ8kvsAQ==",
-    "sha256": "19ec997e70ff987d10703899f994c1229377003db043c8888b94cabe469ec6ab",
-    "size": 4963579,
+    "filename": "huixiang-1.0.8.hxhot",
+    "url": "artifacts/huixiang-1.0.8.hxhot",
+    "sigUrl": "artifacts/huixiang-1.0.8.hxhot.sig",
+    "signature": "aYKAF4LumJDGVdhgpNY5YbyaLsqnbhN/lfF8lJ+bupa0ltQvaIQRhu6q1OkJvwcqi4elfVQwpHuhzckE3X83BQ==",
+    "sha256": "67ee4af5e591e986773ef9c4d286ab1eff7b6ac0e9ac6c669429fc2c53f7c9d9",
+    "size": 4968512,
     "fileCount": 142
   },
   "signatureKeyId": "huixiang-release-2026",
-  "signature": "KtcIqt3sRgNk5529QpOXa6Vs2m2c1mp3oV2O8uZYYreF6CguM78KU5+eLZpKfSAbNgP1L9Ki2D7UOSZ/YYqSDg=="
+  "signature": "NWpLP4KwSqp9+Tyd+q9tMGclfnZUrqZ3oioii6eCi8mZcSVJyaVF/YIaUfq4Sw6F5tTajPdC9SBMK5+d/XpxBg=="
 }
